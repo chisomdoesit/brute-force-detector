@@ -1,0 +1,4 @@
+2025-09-08 17:54:00 - [ALERT] 1.2.3.4 failed 3 times
+2025-09-08 17:54:00 - Failed to block 1.2.3.4: Command '['sudo', 'iptables', '-A', 'INPUT', '-s', '1.2.3.4', '-j', 'DROP']' returned non-zero exit status 2147942405.
+2025-09-09 17:37:26 - [ALERT] 1.2.3.4 failed 3 times
+2025-09-09 17:37:26 - Failed to block 1.2.3.4: Command '['sudo', 'iptables', '-A', 'INPUT', '-s', '1.2.3.4', '-j', 'DROP']' returned non-zero exit status 2147942405.
